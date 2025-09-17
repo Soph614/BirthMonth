@@ -10,7 +10,7 @@ public class BirthMonth
         {
             int birthMonth = in.nextInt(); // this assigns it to an integer value
             in.nextLine(); // this clears the buffer
-            if (birthMonth == (1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12)) // (i didn't know how to write this any smaller, if you could remind me how to, that would  be great)
+            if ((birthMonth <= 12) & (birthMonth >= 1)) // (i didn't know how to write this any smaller, if you could remind me how to, that would  be great)
             {
                 System.out.println("You said your birth month is " + birthMonth + "."); // successful completion
             }
@@ -19,11 +19,11 @@ public class BirthMonth
                 System.out.println("You entered an incorrect month value (" + birthMonth + ").");
             }
         }
-        else if (in.hasNextDouble()) // if the user enters sa double value
+        else if (in.hasNextDouble()) // if the user enters a double value
         {
             double doubleTrash = in.nextDouble(); // assigns the double value to variable "doubleTrash"
             in.nextLine(); // clears the buffer
-            System.out.println("You entered an incorrect value (" + doubleTrash + "). Decimals are not allowed.");
+            System.out.println("You entered an incorrect month value (" + doubleTrash + "). Decimals are not allowed.");
         }
         else // if it's letters
         {
